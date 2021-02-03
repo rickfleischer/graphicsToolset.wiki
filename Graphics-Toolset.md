@@ -1,0 +1,2 @@
+# tl;dr
+There are many "code rich" environments (e.g., Smalltalk, Lisp).I believe in a data-rich environment.  These graphics analysis/synthesis tools will "show their work," as it were.  At least that's the plan.
